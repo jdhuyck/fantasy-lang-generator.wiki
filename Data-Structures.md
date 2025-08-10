@@ -16,11 +16,6 @@ graph TD
 
 **Title:** `Phonology`
 **Content:**
-```markdown
-# Phonology Data Structure
-
-## Core Components
-
 
 ```typescript
 interface Phonology {

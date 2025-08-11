@@ -171,7 +171,7 @@
             "required": ["consonants", "vowels", "syllable"]
         },
 
-        "vocabluary": {
+        "vocabulary": {
             "type": "object",
             "properties": {
                 "base_words": {
